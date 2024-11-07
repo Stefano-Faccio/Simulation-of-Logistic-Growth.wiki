@@ -35,6 +35,12 @@ A **data.txt** file, containing the parameters' setting on the first 9 rows and 
 2. miniBootstrap.m
 3. getParamPlots.m
 
+
+> [!NOTE]  
+> The output test (**data.txt**) is too large and cannot be uploaded to Github: it was uploaded with Github LFS. This service has strict limitations on the number of times files can be downloaded per month, regardless of the number of users. It is therefore possible that you may encounter difficulties in downloading this file. 
+> In any case, this file is the exact output of the corresponding simulation. So, it can also be produced by running the simulation and then moved to the corresponding Output Analysis folder.
+
+
 ### A. Parameter space exploration
 
 Supplementary table 1, referring to footnote 6:
@@ -42,8 +48,4 @@ Supplementary table 1, referring to footnote 6:
 > 95% confidence intervals (computed with the Bootstrap method) of 5200 observed L (iteration grand mean) values, for each setting, are given in Supplementary Table 1.
 
 [SupplementaryTable1.csv](https://github.com/Stefano-Faccio/Simulation-of-Logistic-Growth/blob/main/Supplementary%20Tables/SupplementaryTable1.csv)
-
-> [!NOTE]  
-> The output test (**data.txt**) is too large and cannot be uploaded to Github: it was uploaded with Github LFS. This service has strict limitations on the number of times files can be downloaded per month, regardless of the number of users. It is therefore possible that you may encounter difficulties in downloading this file. 
-> In any case, this file is the exact output of the corresponding simulation. So, it can also be produced by running the simulation and then moved to the corresponding Output Analysis folder.
 
