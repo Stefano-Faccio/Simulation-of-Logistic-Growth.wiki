@@ -1,4 +1,4 @@
-To perform the tuning and obtain reproducible results, run the **LogisticSimulation.csproj** file, after setting the input parameters accordingly.
+To perform the tuning and obtain reproducible results, open the **Parameter space exploration/Simulation/** project folder with Visual Studio, compile and run, after setting the input parameters accordingly.
 
 ### Program.cs
 
@@ -29,7 +29,7 @@ static int ITERATIONS = 500;
 static decimal R_D = 0.05M;
 ```
 
-A **data.txt** file, containing the parameters' setting on the first 9 rows and the corresponding data points (4 parameters + 500 iteration means) for each setting (row) in the following rows, is the tuning output, analyzed by the **tuning.m** main Matlab file, with the following ordered list of function calls:
+A **data.txt** file, containing the parameters' setting on the first 9 rows and the corresponding data points (4 parameters + 500 iteration means) for each setting (row) in the following rows, is the tuning output (can be also found in the **Parameter space exploration/Output Analysis/** directory). The tuning output is analyzed by the **Parameter space exploration/Output Analysis/tuning.m** main Matlab file, with the following ordered list of function calls:
 
 1. getTuningOutput.m
 2. miniBootstrap.m
@@ -41,4 +41,4 @@ Supplementary table 1, referring to footnote 6:
 
 > 95% confidence intervals (computed with the Bootstrap method) of 5200 observed L (iteration grand mean) values, for each setting, are given in Supplementary Table 1.
 
-[SupplementaryTable1.csv](https://github.com/user-attachments/files/16100984/SupplementaryTable1.csv)
+[SupplementaryTable1.csv](https://github.com/Stefano-Faccio/Simulation-of-Logistic-Growth/blob/main/Supplementary%20Tables/SupplementaryTable1.csv)
